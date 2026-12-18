@@ -1,0 +1,4 @@
+# RECS 2020 microdata are downloaded from EIA (see README)
+data/recs2020_public_v7.csv
+__pycache__/
+*.pyc
